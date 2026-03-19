@@ -1,0 +1,3 @@
+PS C:\Users\cloud\wordpress-project> git push -u origin main
+remote: Permission to Ambiga1983/exemplifi.git denied to gowthamjoe2819-cyber.
+fatal: unable to access 'https://github.com/Ambiga1983/exemplifi.git/': The requested URL returned error: 403
